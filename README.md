@@ -80,34 +80,10 @@ filename
 
 All original trip fields
 
-🧪 Homework – SQL Queries & Answers
+🧪 Homework – SQL Queries 
 
 Below are the exact SQL queries used to answer the homework quiz questions.
 
-Q1: Uncompressed file size for Yellow Taxi – December 2020
-
-📍 Checked in Kestra execution logs after extraction:
-
-ls -lh yellow_tripdata_2020-12.csv
-
-
-✅ Answer: 134.5 MiB
-
-Q2: Rendered value of the file variable
-{{inputs.taxi}}_tripdata_{{execution.startDate | date('yyyy-MM')}}.csv
-
-
-With:
-
-taxi = green
-
-year = 2020
-
-month = 04
-
-✅ Rendered value:
-
-green_tripdata_2020-04.csv
 
 Q3: Total rows for Yellow Taxi – Year 2020
 SELECT COUNT(*) AS total_rows
@@ -115,33 +91,16 @@ FROM public.yellow_tripdata
 WHERE filename LIKE 'yellow_tripdata_2020-%';
 
 
-✅ Answer: 24,648,499
-
 Q4: Total rows for Green Taxi – Year 2020
 SELECT COUNT(*) AS total_rows
 FROM public.green_tripdata
 WHERE filename LIKE 'green_tripdata_2020-%';
 
 
-✅ Answer: 1,734,051
-
 Q5: Total rows for Yellow Taxi – March 2021
 SELECT COUNT(*) AS total_rows
 FROM public.yellow_tripdata
 WHERE filename = 'yellow_tripdata_2021-03.csv';
-
-
-✅ Answer: 1,925,152
-
-Q6: Configure timezone to New York in Kestra Schedule
-
-Correct configuration:
-
-timezone: America/New_York
-
-
-✅ Correct answer:
-Add a timezone property set to America/New_York
 
 ▶️ How to Run
 docker compose up -d
