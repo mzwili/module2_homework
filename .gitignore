@@ -1,0 +1,18 @@
+# Environment variables / secrets
+.env
+.env.*
+
+# Kestra local storage
+.kestra/
+.kestra-local/
+storage/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# OS / Editor noise
+.DS_Store
+.vscode/
+.idea/
